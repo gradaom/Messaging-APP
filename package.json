@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vue-tsc --noEmit && vite build",
+    "dev": "node init && vite",
+    "build": "node init && vue-tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -16,6 +16,7 @@
     "focus-trap": "^7.0.0",
     "linkify-string": "^4.0.2",
     "linkifyjs": "^4.0.2",
+    "node-fetch": "^3.3.2",
     "pinia": "^2.0.22",
     "prettier": "^2.8.4",
     "tailwind-merge": "^1.10.0",
